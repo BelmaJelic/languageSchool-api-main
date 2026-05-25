@@ -1,0 +1,52 @@
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.csproj.AssemblyReference.cache
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.AssemblyInfoInputs.cache
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.AssemblyInfo.cs
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.csproj.CoreCompileInputs.cache
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.sourcelink.json
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Application.deps.json
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Application.dll
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Application.pdb
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Domain.dll
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Shared.dll
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Domain.pdb
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Shared.pdb
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\Language.92317C44.Up2Date
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.dll
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\refint\LanguageSchool.Application.dll
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.pdb
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\ref\LanguageSchool.Application.dll
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Application.deps.json
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Application.dll
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Application.pdb
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Domain.dll
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Shared.dll
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Domain.pdb
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Shared.pdb
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.csproj.AssemblyReference.cache
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.AssemblyInfoInputs.cache
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.AssemblyInfo.cs
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.csproj.CoreCompileInputs.cache
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\Language.92317C44.Up2Date
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.dll
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\refint\LanguageSchool.Application.dll
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.pdb
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\obj\Debug\net8.0\ref\LanguageSchool.Application.dll
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Application.deps.json
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Application.dll
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Application.pdb
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Domain.dll
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Shared.dll
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Domain.pdb
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Application\bin\Debug\net8.0\LanguageSchool.Shared.pdb
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.csproj.AssemblyReference.cache
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.AssemblyInfoInputs.cache
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.AssemblyInfo.cs
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.csproj.CoreCompileInputs.cache
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.csproj.CopyComplete
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.dll
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Application\obj\Debug\net8.0\refint\LanguageSchool.Application.dll
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Application\obj\Debug\net8.0\LanguageSchool.Application.pdb
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Application\obj\Debug\net8.0\ref\LanguageSchool.Application.dll

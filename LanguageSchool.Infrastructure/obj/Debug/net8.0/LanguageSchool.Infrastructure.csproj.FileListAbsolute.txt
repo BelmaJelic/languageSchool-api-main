@@ -1,0 +1,102 @@
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.AssemblyInfo.cs
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.sourcelink.json
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Infrastructure.deps.json
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Infrastructure.runtimeconfig.json
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Infrastructure.dll
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Infrastructure.pdb
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Application.dll
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Domain.dll
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Shared.dll
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Application.pdb
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Domain.pdb
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Shared.pdb
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\Language.352E69D4.Up2Date
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.dll
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\refint\LanguageSchool.Infrastructure.dll
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.pdb
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.genruntimeconfig.cache
+C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\ref\LanguageSchool.Infrastructure.dll
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.AssemblyInfo.cs
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.dll
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\refint\LanguageSchool.Infrastructure.dll
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.pdb
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-Black.ttf
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-BlackItalic.ttf
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-Bold.ttf
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-BoldItalic.ttf
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-ExtraBold.ttf
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-ExtraBoldItalic.ttf
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-ExtraLight.ttf
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-ExtraLightItalic.ttf
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-Italic.ttf
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-Light.ttf
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-LightItalic.ttf
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-Medium.ttf
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-MediumItalic.ttf
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-Regular.ttf
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-SemiBold.ttf
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-SemiBoldItalic.ttf
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-Thin.ttf
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-ThinItalic.ttf
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\OFL.txt
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Infrastructure.deps.json
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Infrastructure.runtimeconfig.json
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Infrastructure.dll
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Infrastructure.pdb
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Application.dll
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Domain.dll
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Shared.dll
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Application.pdb
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Domain.pdb
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Shared.pdb
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\Language.352E69D4.Up2Date
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.genruntimeconfig.cache
+C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Infrastructure\obj\Debug\net8.0\ref\LanguageSchool.Infrastructure.dll
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-Black.ttf
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-BlackItalic.ttf
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-Bold.ttf
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-BoldItalic.ttf
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-ExtraBold.ttf
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-ExtraBoldItalic.ttf
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-ExtraLight.ttf
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-ExtraLightItalic.ttf
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-Italic.ttf
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-Light.ttf
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-LightItalic.ttf
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-Medium.ttf
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-MediumItalic.ttf
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-Regular.ttf
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-SemiBold.ttf
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-SemiBoldItalic.ttf
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-Thin.ttf
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\Lato-ThinItalic.ttf
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LatoFont\OFL.txt
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Infrastructure.deps.json
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Infrastructure.runtimeconfig.json
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Infrastructure.dll
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Infrastructure.pdb
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Application.dll
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Domain.dll
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Shared.dll
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Application.pdb
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Domain.pdb
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\bin\Debug\net8.0\LanguageSchool.Shared.pdb
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.AssemblyInfo.cs
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.csproj.CopyComplete
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.dll
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\obj\Debug\net8.0\refint\LanguageSchool.Infrastructure.dll
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.pdb
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\obj\Debug\net8.0\LanguageSchool.Infrastructure.genruntimeconfig.cache
+C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.Infrastructure\obj\Debug\net8.0\ref\LanguageSchool.Infrastructure.dll

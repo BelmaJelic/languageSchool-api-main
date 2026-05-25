@@ -1,0 +1,13 @@
+2026-04-28 12:35:03Z | /api/Auth/login | 1358 ms
+2026-04-28 12:35:04Z | /api/Courses | 561 ms
+2026-04-28 19:25:16Z | /api/Auth/login | 408 ms
+2026-04-30 15:01:14Z | /api/auth/login | 1483 ms
+2026-04-30 15:07:26Z | /api/Auth/login | 1715 ms
+2026-04-30 15:07:27Z | /api/Courses | 615 ms
+2026-04-30 15:30:14Z | /api/Auth/register | 630 ms
+2026-04-30 15:30:21Z | /api/Courses/report/pdf | 1752 ms
+2026-04-30 15:50:17Z | /api/Auth/refresh | 410 ms
+2026-04-30 16:17:23Z | /api/Auth/refresh | 1080 ms
+2026-04-30 16:38:08Z | /api/Auth/logout | 863 ms
+2026-04-30 16:38:24Z | /api/Auth/login | 775 ms
+2026-05-05 08:50:48Z | /api/Auth/login | 728 ms

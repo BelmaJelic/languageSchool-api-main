@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "WQt+Uv9FohWixX2LsPFj9e8/4ldQtgsD8a13BAvTPpISV8M97RCXtwrSDCOw1x9yWzkW6EEfZkOjDy9898ZG4A==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Domain\\LanguageSchool.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\macic\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512",
+    "C:\\Users\\macic\\.nuget\\packages\\microsoft.extensions.options\\9.0.9\\microsoft.extensions.options.9.0.9.nupkg.sha512",
+    "C:\\Users\\macic\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.9\\microsoft.extensions.primitives.9.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}

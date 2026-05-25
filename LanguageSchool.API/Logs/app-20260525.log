@@ -1,0 +1,6 @@
+[][2026-05-25 11:33:59 INF] LanguageSchool API started successfully.
+[][2026-05-25 11:33:59 INF] Now listening on: http://localhost:5177
+[][2026-05-25 11:33:59 INF] Application started. Press Ctrl+C to shut down.
+[][2026-05-25 11:33:59 INF] Hosting environment: Development
+[][2026-05-25 11:33:59 INF] Content root path: C:\Users\macic\Desktop\RS1 seminarski\languageSchool-api-main\LanguageSchool.API
+[][2026-05-25 11:35:06 INF] Host aborted by EF Core tooling (design-time) - its ok.

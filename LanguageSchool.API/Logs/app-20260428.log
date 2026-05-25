@@ -1,0 +1,744 @@
+[][2026-04-28 12:05:22 FTL] Market API terminated unexpectedly.
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - An attempt was made to access a socket in a way forbidden by its access permissions.)
+ ---> System.ComponentModel.Win32Exception (10013): An attempt was made to access a socket in a way forbidden by its access permissions.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.HistoryRepository.ExistsAsync(CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.MigrateAsync(String targetMigration, CancellationToken cancellationToken)
+   at LanguageSchool.Infrastructure.DatabaseInitializer.InitializeDatabaseAsync(IServiceProvider services, IHostEnvironment env) in C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\DatabaseInitializer.cs:line 27
+   at LanguageSchool.Infrastructure.DatabaseInitializer.InitializeDatabaseAsync(IServiceProvider services, IHostEnvironment env) in C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\DatabaseInitializer.cs:line 32
+   at Program.Main(String[] args) in C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.API\Program.cs:line 91
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:10013,State:0,Class:20
+[][2026-04-28 14:16:00 FTL] Market API terminated unexpectedly.
+Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - An attempt was made to access a socket in a way forbidden by its access permissions.)
+ ---> System.ComponentModel.Win32Exception (10013): An attempt was made to access a socket in a way forbidden by its access permissions.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerDatabaseCreator.<>c__DisplayClass20_0.<<ExistsAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.HistoryRepository.ExistsAsync(CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Migrations.Internal.Migrator.MigrateAsync(String targetMigration, CancellationToken cancellationToken)
+   at LanguageSchool.Infrastructure.DatabaseInitializer.InitializeDatabaseAsync(IServiceProvider services, IHostEnvironment env) in C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\DatabaseInitializer.cs:line 27
+   at LanguageSchool.Infrastructure.DatabaseInitializer.InitializeDatabaseAsync(IServiceProvider services, IHostEnvironment env) in C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\DatabaseInitializer.cs:line 32
+   at Program.Main(String[] args) in C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.API\Program.cs:line 91
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:10013,State:0,Class:20
+[][2026-04-28 14:25:59 ERR] Failed executing DbCommand (38ms) [Parameters=[@p0='?' (Size = 250), @p1='?' (DbType = Int32), @p2='?' (DbType = DateTime2), @p3='?' (Size = 200), @p4='?' (Size = 4000), @p5='?' (DbType = DateTime2), @p6='?' (Size = 100), @p7='?' (DbType = Boolean), @p8='?' (DbType = Boolean), @p9='?' (DbType = Boolean), @p10='?' (DbType = Boolean), @p11='?' (Size = 100), @p12='?' (DbType = DateTime2), @p13='?' (Size = 4000), @p14='?' (Size = 4000), @p15='?' (DbType = DateTime2), @p16='?' (Size = 20), @p17='?' (Size = 500), @p18='?' (Size = 50), @p19='?' (Size = 250), @p20='?' (DbType = Int32), @p21='?' (DbType = DateTime2), @p22='?' (Size = 200), @p23='?' (Size = 4000), @p24='?' (DbType = DateTime2), @p25='?' (Size = 100), @p26='?' (DbType = Boolean), @p27='?' (DbType = Boolean), @p28='?' (DbType = Boolean), @p29='?' (DbType = Boolean), @p30='?' (Size = 100), @p31='?' (DbType = DateTime2), @p32='?' (Size = 4000), @p33='?' (Size = 4000), @p34='?' (DbType = DateTime2), @p35='?' (Size = 20), @p36='?' (Size = 500), @p37='?' (Size = 50), @p38='?' (Size = 250), @p39='?' (DbType = Int32), @p40='?' (DbType = DateTime2), @p41='?' (Size = 200), @p42='?' (Size = 4000), @p43='?' (DbType = DateTime2), @p44='?' (Size = 100), @p45='?' (DbType = Boolean), @p46='?' (DbType = Boolean), @p47='?' (Size = 100), @p48='?' (DbType = DateTime2), @p49='?' (Size = 4000), @p50='?' (Size = 4000), @p51='?' (DbType = DateTime2), @p52='?' (Size = 20), @p53='?' (Size = 500), @p54='?' (Size = 50), @p55='?' (Size = 250), @p56='?' (DbType = Int32), @p57='?' (DbType = DateTime2), @p58='?' (Size = 200), @p59='?' (Size = 4000), @p60='?' (DbType = DateTime2), @p61='?' (Size = 100), @p62='?' (DbType = Boolean), @p63='?' (DbType = Boolean), @p64='?' (Size = 100), @p65='?' (DbType = DateTime2), @p66='?' (Size = 4000), @p67='?' (Size = 4000), @p68='?' (DbType = DateTime2), @p69='?' (Size = 20), @p70='?' (Size = 500), @p71='?' (Size = 50), @p72='?' (Size = 250), @p73='?' (DbType = Int32), @p74='?' (DbType = DateTime2), @p75='?' (Size = 200), @p76='?' (Size = 4000), @p77='?' (DbType = DateTime2), @p78='?' (Size = 100), @p79='?' (DbType = Boolean), @p80='?' (DbType = Boolean), @p81='?' (Size = 100), @p82='?' (DbType = DateTime2), @p83='?' (Size = 4000), @p84='?' (Size = 4000), @p85='?' (DbType = DateTime2), @p86='?' (Size = 20), @p87='?' (Size = 500), @p88='?' (Size = 50)], CommandType='"Text"', CommandTimeout='30']
+SET NOCOUNT ON;
+INSERT INTO [Users] ([Address], [CityId], [CreatedAtUtc], [Email], [EmailVerificationToken], [EmailVerificationTokenExpiry], [Firstname], [IsAdmin], [IsDeleted], [IsEmailVerified], [IsEmployee], [Lastname], [ModifiedAtUtc], [PasswordHash], [PasswordResetToken], [PasswordResetTokenExpiry], [PhoneNumber], [ProfileImagePath], [Username])
+OUTPUT INSERTED.[Id], INSERTED.[IsEnabled], INSERTED.[IsManager], INSERTED.[TokenVersion]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18);
+INSERT INTO [Users] ([Address], [CityId], [CreatedAtUtc], [Email], [EmailVerificationToken], [EmailVerificationTokenExpiry], [Firstname], [IsDeleted], [IsEmailVerified], [IsEmployee], [IsManager], [Lastname], [ModifiedAtUtc], [PasswordHash], [PasswordResetToken], [PasswordResetTokenExpiry], [PhoneNumber], [ProfileImagePath], [Username])
+OUTPUT INSERTED.[Id], INSERTED.[IsAdmin], INSERTED.[IsEnabled], INSERTED.[TokenVersion]
+VALUES (@p19, @p20, @p21, @p22, @p23, @p24, @p25, @p26, @p27, @p28, @p29, @p30, @p31, @p32, @p33, @p34, @p35, @p36, @p37);
+MERGE [Users] USING (
+VALUES (@p38, @p39, @p40, @p41, @p42, @p43, @p44, @p45, @p46, @p47, @p48, @p49, @p50, @p51, @p52, @p53, @p54, 0),
+(@p55, @p56, @p57, @p58, @p59, @p60, @p61, @p62, @p63, @p64, @p65, @p66, @p67, @p68, @p69, @p70, @p71, 1),
+(@p72, @p73, @p74, @p75, @p76, @p77, @p78, @p79, @p80, @p81, @p82, @p83, @p84, @p85, @p86, @p87, @p88, 2)) AS i ([Address], [CityId], [CreatedAtUtc], [Email], [EmailVerificationToken], [EmailVerificationTokenExpiry], [Firstname], [IsDeleted], [IsEmailVerified], [Lastname], [ModifiedAtUtc], [PasswordHash], [PasswordResetToken], [PasswordResetTokenExpiry], [PhoneNumber], [ProfileImagePath], [Username], _Position) ON 1=0
+WHEN NOT MATCHED THEN
+INSERT ([Address], [CityId], [CreatedAtUtc], [Email], [EmailVerificationToken], [EmailVerificationTokenExpiry], [Firstname], [IsDeleted], [IsEmailVerified], [Lastname], [ModifiedAtUtc], [PasswordHash], [PasswordResetToken], [PasswordResetTokenExpiry], [PhoneNumber], [ProfileImagePath], [Username])
+VALUES (i.[Address], i.[CityId], i.[CreatedAtUtc], i.[Email], i.[EmailVerificationToken], i.[EmailVerificationTokenExpiry], i.[Firstname], i.[IsDeleted], i.[IsEmailVerified], i.[Lastname], i.[ModifiedAtUtc], i.[PasswordHash], i.[PasswordResetToken], i.[PasswordResetTokenExpiry], i.[PhoneNumber], i.[ProfileImagePath], i.[Username])
+OUTPUT INSERTED.[Id], INSERTED.[IsAdmin], INSERTED.[IsEmployee], INSERTED.[IsEnabled], INSERTED.[IsManager], INSERTED.[TokenVersion], i._Position;
+[][2026-04-28 14:25:59 ERR] An exception occurred in the database while saving changes for context type 'LanguageSchool.Infrastructure.Database.DatabaseContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'EmailVerificationToken'.
+Invalid column name 'EmailVerificationTokenExpiry'.
+Invalid column name 'IsEmailVerified'.
+Invalid column name 'PasswordResetToken'.
+Invalid column name 'PasswordResetTokenExpiry'.
+Invalid column name 'EmailVerificationToken'.
+Invalid column name 'EmailVerificationTokenExpiry'.
+Invalid column name 'IsEmailVerified'.
+Invalid column name 'PasswordResetToken'.
+Invalid column name 'PasswordResetTokenExpiry'.
+Invalid column name 'EmailVerificationToken'.
+Invalid column name 'EmailVerificationTokenExpiry'.
+Invalid column name 'IsEmailVerified'.
+Invalid column name 'PasswordResetToken'.
+Invalid column name 'PasswordResetTokenExpiry'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:4f1a1042-5787-437f-abfb-d68d547bd0d9
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'EmailVerificationToken'.
+Invalid column name 'EmailVerificationTokenExpiry'.
+Invalid column name 'IsEmailVerified'.
+Invalid column name 'PasswordResetToken'.
+Invalid column name 'PasswordResetTokenExpiry'.
+Invalid column name 'EmailVerificationToken'.
+Invalid column name 'EmailVerificationTokenExpiry'.
+Invalid column name 'IsEmailVerified'.
+Invalid column name 'PasswordResetToken'.
+Invalid column name 'PasswordResetTokenExpiry'.
+Invalid column name 'EmailVerificationToken'.
+Invalid column name 'EmailVerificationTokenExpiry'.
+Invalid column name 'IsEmailVerified'.
+Invalid column name 'PasswordResetToken'.
+Invalid column name 'PasswordResetTokenExpiry'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:4f1a1042-5787-437f-abfb-d68d547bd0d9
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+[][2026-04-28 14:25:59 FTL] Market API terminated unexpectedly.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'EmailVerificationToken'.
+Invalid column name 'EmailVerificationTokenExpiry'.
+Invalid column name 'IsEmailVerified'.
+Invalid column name 'PasswordResetToken'.
+Invalid column name 'PasswordResetTokenExpiry'.
+Invalid column name 'EmailVerificationToken'.
+Invalid column name 'EmailVerificationTokenExpiry'.
+Invalid column name 'IsEmailVerified'.
+Invalid column name 'PasswordResetToken'.
+Invalid column name 'PasswordResetTokenExpiry'.
+Invalid column name 'EmailVerificationToken'.
+Invalid column name 'EmailVerificationTokenExpiry'.
+Invalid column name 'IsEmailVerified'.
+Invalid column name 'PasswordResetToken'.
+Invalid column name 'PasswordResetTokenExpiry'.
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<ExecuteDbDataReaderAsync>b__211_0(Task`1 result)
+   at System.Threading.Tasks.ContinuationResultTaskFromResultTask`2.InnerInvoke()
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+ClientConnectionId:4f1a1042-5787-437f-abfb-d68d547bd0d9
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at LanguageSchool.Infrastructure.Database.Seeders.DynamicDataSeeder.SeedUsersAsync(DatabaseContext context) in C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\Database\Seeders\DynamicDataSeeder.cs:line 86
+   at LanguageSchool.Infrastructure.Database.Seeders.DynamicDataSeeder.SeedAsync(DatabaseContext context) in C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\Database\Seeders\DynamicDataSeeder.cs:line 19
+   at LanguageSchool.Infrastructure.DatabaseInitializer.InitializeDatabaseAsync(IServiceProvider services, IHostEnvironment env) in C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\DatabaseInitializer.cs:line 31
+   at LanguageSchool.Infrastructure.DatabaseInitializer.InitializeDatabaseAsync(IServiceProvider services, IHostEnvironment env) in C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\DatabaseInitializer.cs:line 32
+   at Program.Main(String[] args) in C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.API\Program.cs:line 91
+[][2026-04-28 14:28:47 INF] Host aborted by EF Core tooling (design-time) - its ok.
+[][2026-04-28 14:29:13 INF] Host aborted by EF Core tooling (design-time) - its ok.
+[][2026-04-28 14:29:43 INF] Market API started successfully.
+[][2026-04-28 14:29:44 INF] Now listening on: http://localhost:5177
+[][2026-04-28 14:29:44 INF] Application started. Press Ctrl+C to shut down.
+[][2026-04-28 14:29:44 INF] Hosting environment: Development
+[][2026-04-28 14:29:44 INF] Content root path: C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.API
+[][2026-04-28 14:32:43 INF] Market API started successfully.
+[][2026-04-28 14:32:43 ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5177: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+[][2026-04-28 14:32:43 FTL] Market API terminated unexpectedly.
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5177: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+   at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.Run(IHost host)
+   at Program.Main(String[] args) in C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.API\Program.cs:line 94
+[][2026-04-28 14:35:01 WRN] Failed to determine the https port for redirect.
+[][2026-04-28 14:35:01 INF] HTTP Request/Response Log:
+  Path: /api/Auth/login
+  Method: OPTIONS
+  Status: 204
+  Duration: 21 ms
+
+[][2026-04-28 14:35:03 WRN] [SLOW REQUEST] /api/Auth/login took 1358 ms
+[][2026-04-28 14:35:03 INF] HTTP Request/Response Log:
+  Path: /api/Auth/login
+  Method: POST
+  Status: 200
+  Duration: 1358 ms
+  Request Body: {"email":"admin@languageschool.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AbGFuZ3VhZ2VzY2hvb2wubG9jYWwiLCJpc19hZG1pbiI6InRydWUiLCJpc19tYW5hZ2VyIjoiZmFsc2UiLCJpc19lbXBsb3llZSI6ImZhbHNlIiwidmVyIjoiMCIsImlhdCI6MTc3NzM3OTcwMiwianRpIjoiODIwZGZiNmNhM2I5NDJkNWJiZTcxZmU2MjQ5NzA1ZGMiLCJhdWQiOlsiTGFuZ3VhZ2VTY2hvb2wuU3BhIiwiTGFuZ3VhZ2VTY2hvb2wuU3BhIl0sIm5iZiI6MTc3NzM3OTcwMiwiZXhwIjoxNzc3MzgwNjAyLCJpc3MiOiJMYW5ndWFnZVNjaG9vbC5BcGkifQ.C-kblzCIMs-QOTq9FyzfZ8cSL4YrwThiQSDohtE75DQ","refreshToken":"bv08MNtkoh01fwnqEjqTT_JSL_jcITYpjJlFOWrwqd7SCsIsfQudYDJwh83gHdfMPFZuBOD-qF2mMiFvBm9pTA","expiresAtUtc":"2026-05-12T12:35:02.930821Z"}
+
+[][2026-04-28 14:35:03 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:35:04 WRN] [SLOW REQUEST] /api/Courses took 561 ms
+[][2026-04-28 14:35:04 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: GET
+  Status: 200
+  Duration: 561 ms
+  Response Body: []
+
+[][2026-04-28 14:36:14 INF] HTTP Request/Response Log:
+  Path: /api/CourseCategories/enabled
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:36:14 INF] HTTP Request/Response Log:
+  Path: /api/CourseCategories/enabled
+  Method: GET
+  Status: 200
+  Duration: 129 ms
+  Response Body: []
+
+[][2026-04-28 14:36:16 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:36:16 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: GET
+  Status: 200
+  Duration: 26 ms
+  Response Body: []
+
+[][2026-04-28 14:36:33 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:36:34 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: GET
+  Status: 200
+  Duration: 14 ms
+  Response Body: []
+
+[][2026-04-28 14:36:40 INF] HTTP Request/Response Log:
+  Path: /api/CourseCategories/enabled
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:36:40 INF] HTTP Request/Response Log:
+  Path: /api/CourseCategories/enabled
+  Method: GET
+  Status: 200
+  Duration: 6 ms
+  Response Body: []
+
+[][2026-04-28 14:36:49 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:36:49 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: GET
+  Status: 200
+  Duration: 7 ms
+  Response Body: []
+
+[][2026-04-28 14:37:00 INF] HTTP Request/Response Log:
+  Path: /api/Auth/logout
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:37:00 INF] HTTP Request/Response Log:
+  Path: /api/Auth/logout
+  Method: POST
+  Status: 200
+  Duration: 229 ms
+  Request Body: {"refreshToken":"bv08MNtkoh01fwnqEjqTT_JSL_jcITYpjJlFOWrwqd7SCsIsfQudYDJwh83gHdfMPFZuBOD-qF2mMiFvBm9pTA"}
+
+[][2026-04-28 14:39:05 INF] HTTP Request/Response Log:
+  Path: /api/Auth/login
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:39:06 INF] HTTP Request/Response Log:
+  Path: /api/Auth/login
+  Method: POST
+  Status: 200
+  Duration: 321 ms
+  Request Body: {"email":"admin@languageschool.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AbGFuZ3VhZ2VzY2hvb2wubG9jYWwiLCJpc19hZG1pbiI6InRydWUiLCJpc19tYW5hZ2VyIjoiZmFsc2UiLCJpc19lbXBsb3llZSI6ImZhbHNlIiwidmVyIjoiMCIsImlhdCI6MTc3NzM3OTk0NiwianRpIjoiYmMzNDE0ZDU3YzkxNDQ1ODhlYzU2YmMyYmZlYTJiN2QiLCJhdWQiOlsiTGFuZ3VhZ2VTY2hvb2wuU3BhIiwiTGFuZ3VhZ2VTY2hvb2wuU3BhIl0sIm5iZiI6MTc3NzM3OTk0NiwiZXhwIjoxNzc3MzgwODQ2LCJpc3MiOiJMYW5ndWFnZVNjaG9vbC5BcGkifQ.IdQr2Lt80OIlmsD5AO9Ob5TX2P5QVc0A1CsCX0CtlUY","refreshToken":"ISuRhEIUzQttzI_qa2U8MD_3aPulPydfwftecg_IES0E-_rI8LBQlleQtg4J3LnmczJFAGcGNiliFU5G8ynGVQ","expiresAtUtc":"2026-05-12T12:39:06.1310484Z"}
+
+[][2026-04-28 14:39:06 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:39:06 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: GET
+  Status: 200
+  Duration: 24 ms
+  Response Body: []
+
+[][2026-04-28 14:39:15 INF] HTTP Request/Response Log:
+  Path: /api/Auth/login
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:39:15 INF] HTTP Request/Response Log:
+  Path: /api/Auth/login
+  Method: POST
+  Status: 200
+  Duration: 346 ms
+  Request Body: {"email":"admin@languageschool.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AbGFuZ3VhZ2VzY2hvb2wubG9jYWwiLCJpc19hZG1pbiI6InRydWUiLCJpc19tYW5hZ2VyIjoiZmFsc2UiLCJpc19lbXBsb3llZSI6ImZhbHNlIiwidmVyIjoiMCIsImlhdCI6MTc3NzM3OTk1NSwianRpIjoiMTRjNzYwZjc2YWQ4NGI5YmE1ZDVmMTY5NTMyMDlhZjIiLCJhdWQiOlsiTGFuZ3VhZ2VTY2hvb2wuU3BhIiwiTGFuZ3VhZ2VTY2hvb2wuU3BhIl0sIm5iZiI6MTc3NzM3OTk1NSwiZXhwIjoxNzc3MzgwODU1LCJpc3MiOiJMYW5ndWFnZVNjaG9vbC5BcGkifQ.dnzu6N2vdKw63zwk3iYoLY248ONEFimWb3ohLUP5fn4","refreshToken":"p6PVaDeu96Df_UwHN0fPwvDyZ8pw6tqy8IebAOxLGEPohur8BzDsO4vTZn54tr7SIgmQnQbwJ7rBHSGQUMInCQ","expiresAtUtc":"2026-05-12T12:39:15.6827925Z"}
+
+[][2026-04-28 14:39:15 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:39:15 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: GET
+  Status: 200
+  Duration: 26 ms
+  Response Body: []
+
+[][2026-04-28 14:39:26 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:39:26 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: GET
+  Status: 200
+  Duration: 4 ms
+  Response Body: []
+
+[][2026-04-28 14:42:22 INF] HTTP Request/Response Log:
+  Path: /api/Auth/login
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:42:22 INF] HTTP Request/Response Log:
+  Path: /api/Auth/login
+  Method: POST
+  Status: 200
+  Duration: 299 ms
+  Request Body: {"email":"admin@languageschool.local","password":"Admin123!","fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiIxIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoiYWRtaW5AbGFuZ3VhZ2VzY2hvb2wubG9jYWwiLCJpc19hZG1pbiI6InRydWUiLCJpc19tYW5hZ2VyIjoiZmFsc2UiLCJpc19lbXBsb3llZSI6ImZhbHNlIiwidmVyIjoiMCIsImlhdCI6MTc3NzM4MDE0MiwianRpIjoiZTBlNzkwY2FiMDUwNGI1NTg5YjQ4ZDQ3MzgzMTlmNDQiLCJhdWQiOlsiTGFuZ3VhZ2VTY2hvb2wuU3BhIiwiTGFuZ3VhZ2VTY2hvb2wuU3BhIl0sIm5iZiI6MTc3NzM4MDE0MiwiZXhwIjoxNzc3MzgxMDQyLCJpc3MiOiJMYW5ndWFnZVNjaG9vbC5BcGkifQ.KJhS0RKxMKs4LfiFtFqQrQj9WPoAh7YZZW2KEmpnrZ0","refreshToken":"p_2kAqWZelLUAVJGRiDY8Bx82KyUfpoIXN9ZTqo3s7uUNhnaELDh6kfgfnqE2NHE0gIgyDK1uwnBLVtf-76xAg","expiresAtUtc":"2026-05-12T12:42:22.9334803Z"}
+
+[][2026-04-28 14:42:23 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:42:23 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: GET
+  Status: 200
+  Duration: 25 ms
+  Response Body: []
+
+[][2026-04-28 14:42:27 INF] HTTP Request/Response Log:
+  Path: /api/CourseCategories/enabled
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:42:27 INF] HTTP Request/Response Log:
+  Path: /api/CourseCategories/enabled
+  Method: GET
+  Status: 200
+  Duration: 241 ms
+  Response Body: []
+
+[][2026-04-28 14:42:29 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:42:29 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: GET
+  Status: 200
+  Duration: 139 ms
+  Response Body: []
+
+[][2026-04-28 14:43:05 INF] HTTP Request/Response Log:
+  Path: /api/Auth/logout
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:43:05 INF] HTTP Request/Response Log:
+  Path: /api/Auth/logout
+  Method: POST
+  Status: 200
+  Duration: 76 ms
+  Request Body: {"refreshToken":"p_2kAqWZelLUAVJGRiDY8Bx82KyUfpoIXN9ZTqo3s7uUNhnaELDh6kfgfnqE2NHE0gIgyDK1uwnBLVtf-76xAg"}
+
+[][2026-04-28 14:43:52 INF] HTTP Request/Response Log:
+  Path: /api/Auth/register
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:43:52 INF] HTTP Request/Response Log:
+  Path: /api/Auth/register
+  Method: POST
+  Status: 201
+  Duration: 281 ms
+  Request Body: {"email":"test@gmail.com","password":"test123","firstname":"test","lastname":"test","phoneNumber":null,"fingerprint":null}
+  Response Body: {"accessToken":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiI2IiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvZW1haWxhZGRyZXNzIjoidGVzdEBnbWFpbC5jb20iLCJpc19hZG1pbiI6ImZhbHNlIiwiaXNfbWFuYWdlciI6ImZhbHNlIiwiaXNfZW1wbG95ZWUiOiJ0cnVlIiwidmVyIjoiMCIsImlhdCI6MTc3NzM4MDIzMiwianRpIjoiNmUyMjUwMmUzY2YzNDkxNjg1YjZhZjUyMmE1ZWYxMDIiLCJhdWQiOlsiTGFuZ3VhZ2VTY2hvb2wuU3BhIiwiTGFuZ3VhZ2VTY2hvb2wuU3BhIl0sIm5iZiI6MTc3NzM4MDIzMiwiZXhwIjoxNzc3MzgxMTMyLCJpc3MiOiJMYW5ndWFnZVNjaG9vbC5BcGkifQ.9KR2BJB5XYz3-d2G0tAr2dm8U_pog5msBspcYYU0yWY","refreshToken":"xyA82EsmoK9uSqy7ZbdoojQKCfXQCkw1OM1R0JtmdqjQqgkNGNisr1PJCE0ikLniyympn_1hJI3-EGFKieLm1g","expiresAtUtc":"2026-05-12T12:43:52.2410803Z"}
+
+[][2026-04-28 14:43:52 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:43:52 INF] HTTP Request/Response Log:
+  Path: /api/Courses
+  Method: GET
+  Status: 200
+  Duration: 31 ms
+  Response Body: []
+
+[][2026-04-28 14:43:53 ERR] Failed to send email to test@gmail.com
+System.Net.Mail.SmtpException: The SMTP server requires a secure connection or the client was not authenticated. The server response was: 5.7.0 Authentication Required. For more information, go to
+   at System.Net.Mail.MailCommand.CheckResponse(SmtpStatusCode statusCode, String response)
+   at System.Net.Mail.MailCommand.EndSend(IAsyncResult result)
+   at System.Net.Mail.SendMailAsyncResult.SendMailFromCompleted(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at System.Net.Mail.SendMailAsyncResult.End(IAsyncResult result)
+   at System.Net.Mail.SmtpClient.SendMailCallback(IAsyncResult result)
+--- End of stack trace from previous location ---
+   at LanguageSchool.Infrastructure.Email.EmailService.SendEmailAsync(String to, String subject, String htmlBody, CancellationToken ct) in C:\Users\ZIRA\rs1-2025-26\LanguageSchool.Backend\LanguageSchool.Infrastructure\Email\EmailService.cs:line 39
+[][2026-04-28 14:43:58 INF] HTTP Request/Response Log:
+  Path: /api/Auth/logout
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 14:43:58 INF] HTTP Request/Response Log:
+  Path: /api/Auth/logout
+  Method: POST
+  Status: 200
+  Duration: 34 ms
+  Request Body: {"refreshToken":"xyA82EsmoK9uSqy7ZbdoojQKCfXQCkw1OM1R0JtmdqjQqgkNGNisr1PJCE0ikLniyympn_1hJI3-EGFKieLm1g"}
+
+[][2026-04-28 15:59:45 INF] Host aborted by EF Core tooling (design-time) - its ok.
+[][2026-04-28 21:24:09 INF] Market API started successfully.
+[][2026-04-28 21:24:09 INF] Now listening on: http://localhost:5177
+[][2026-04-28 21:24:09 INF] Application started. Press Ctrl+C to shut down.
+[][2026-04-28 21:24:09 INF] Hosting environment: Development
+[][2026-04-28 21:24:09 INF] Content root path: C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API
+[][2026-04-28 21:25:16 WRN] Failed to determine the https port for redirect.
+[][2026-04-28 21:25:16 INF] HTTP Request/Response Log:
+  Path: /api/Auth/login
+  Method: OPTIONS
+  Status: 204
+  Duration: 21 ms
+
+[][2026-04-28 21:25:16 WRN] reCAPTCHA token is empty
+[][2026-04-28 21:25:16 WRN] [SLOW REQUEST] /api/Auth/login took 408 ms
+[][2026-04-28 21:25:16 INF] HTTP Request/Response Log:
+  Path: /api/Auth/login
+  Method: POST
+  Status: 200
+  Duration: 408 ms
+  Request Body: {"email":"admin@languageschool.local","password":"Admin123!","fingerprint":null}
+
+[][2026-04-28 21:25:16 ERR] An unhandled exception has occurred while executing the request.
+LanguageSchool.Application.Common.Exceptions.LanguageSchoolConflictException: reCAPTCHA verifikacija nije uspjela. Pokušajte ponovo.
+   at LoginCommandHandler.Handle(LoginCommand request, CancellationToken ct) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\Modules\Auth\Commands\Login\LoginCommandHandler.cs:line 16
+   at LanguageSchool.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at AuthController.Login(LoginCommand command, CancellationToken ct) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Controllers\AuthController.cs:line 22
+   at lambda_method8(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at LanguageSchool.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at LanguageSchool.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at LanguageSchool.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-04-28 21:25:16 ERR] Unhandled exception. Path: /api/Auth/login, Method: POST, TraceId: 00-efe4722fe8810856ffbd493005ad75c9-32b94353ec5bb755-00, User: anonymous
+LanguageSchool.Application.Common.Exceptions.LanguageSchoolConflictException: reCAPTCHA verifikacija nije uspjela. Pokušajte ponovo.
+   at LoginCommandHandler.Handle(LoginCommand request, CancellationToken ct) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\Modules\Auth\Commands\Login\LoginCommandHandler.cs:line 16
+   at LanguageSchool.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at AuthController.Login(LoginCommand command, CancellationToken ct) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Controllers\AuthController.cs:line 22
+   at lambda_method8(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at LanguageSchool.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at LanguageSchool.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at LanguageSchool.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-04-28 21:25:21 INF] HTTP Request/Response Log:
+  Path: /api/Auth/login
+  Method: OPTIONS
+  Status: 204
+  Duration: 1 ms
+
+[][2026-04-28 21:25:21 WRN] reCAPTCHA token is empty
+[][2026-04-28 21:25:21 INF] HTTP Request/Response Log:
+  Path: /api/Auth/login
+  Method: POST
+  Status: 200
+  Duration: 31 ms
+  Request Body: {"email":"admin@languageschool.local","password":"Admin123!","fingerprint":null}
+
+[][2026-04-28 21:25:21 ERR] An unhandled exception has occurred while executing the request.
+LanguageSchool.Application.Common.Exceptions.LanguageSchoolConflictException: reCAPTCHA verifikacija nije uspjela. Pokušajte ponovo.
+   at LoginCommandHandler.Handle(LoginCommand request, CancellationToken ct) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\Modules\Auth\Commands\Login\LoginCommandHandler.cs:line 16
+   at LanguageSchool.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at AuthController.Login(LoginCommand command, CancellationToken ct) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Controllers\AuthController.cs:line 22
+   at lambda_method8(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at LanguageSchool.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at LanguageSchool.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at LanguageSchool.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-04-28 21:25:21 ERR] Unhandled exception. Path: /api/Auth/login, Method: POST, TraceId: 00-f8757efa18ff9e7d283caf77dea74286-89fc86bf7f7e7deb-00, User: anonymous
+LanguageSchool.Application.Common.Exceptions.LanguageSchoolConflictException: reCAPTCHA verifikacija nije uspjela. Pokušajte ponovo.
+   at LoginCommandHandler.Handle(LoginCommand request, CancellationToken ct) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\Modules\Auth\Commands\Login\LoginCommandHandler.cs:line 16
+   at LanguageSchool.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at AuthController.Login(LoginCommand command, CancellationToken ct) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Controllers\AuthController.cs:line 22
+   at lambda_method8(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at LanguageSchool.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at LanguageSchool.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at LanguageSchool.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-04-28 21:25:40 INF] HTTP Request/Response Log:
+  Path: /api/Auth/register
+  Method: OPTIONS
+  Status: 204
+  Duration: 0 ms
+
+[][2026-04-28 21:25:40 WRN] reCAPTCHA token is empty
+[][2026-04-28 21:25:40 INF] HTTP Request/Response Log:
+  Path: /api/Auth/register
+  Method: POST
+  Status: 200
+  Duration: 57 ms
+  Request Body: {"email":"test@gmail.com","password":"test123","firstname":"test","lastname":"test","phoneNumber":null,"fingerprint":null}
+
+[][2026-04-28 21:25:40 ERR] An unhandled exception has occurred while executing the request.
+LanguageSchool.Application.Common.Exceptions.LanguageSchoolConflictException: reCAPTCHA verifikacija nije uspjela. Pokušajte ponovo.
+   at RegisterCommandHandler.Handle(RegisterCommand request, CancellationToken ct) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\Modules\Auth\Commands\Register\RegisterCommandHandler.cs:line 17
+   at LanguageSchool.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at AuthController.Register(RegisterCommand command, CancellationToken ct) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Controllers\AuthController.cs:line 14
+   at lambda_method20(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at LanguageSchool.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at LanguageSchool.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at LanguageSchool.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+[][2026-04-28 21:25:40 ERR] Unhandled exception. Path: /api/Auth/register, Method: POST, TraceId: 00-15a2d0f10a17dc3c26d419700cc238ae-704cc1b76950ee62-00, User: anonymous
+LanguageSchool.Application.Common.Exceptions.LanguageSchoolConflictException: reCAPTCHA verifikacija nije uspjela. Pokušajte ponovo.
+   at RegisterCommandHandler.Handle(RegisterCommand request, CancellationToken ct) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\Modules\Auth\Commands\Register\RegisterCommandHandler.cs:line 17
+   at LanguageSchool.Application.Common.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.Application\Common\Behaviors\ValidationBehavior.cs:line 19
+   at AuthController.Register(RegisterCommand command, CancellationToken ct) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Controllers\AuthController.cs:line 14
+   at lambda_method20(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at LanguageSchool.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Middleware\RequestResponseLoggingMiddleware.cs:line 38
+   at LanguageSchool.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at LanguageSchool.API.Middleware.RequestResponseLoggingMiddleware.InvokeAsync(HttpContext context) in C:\Users\ZIRA\Desktop\RS1\LanguageSchool.Backend\LanguageSchool.API\Middleware\RequestResponseLoggingMiddleware.cs:line 86
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)

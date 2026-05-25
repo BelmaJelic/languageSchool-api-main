@@ -1,0 +1,352 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Infrastructure\\LanguageSchool.Infrastructure.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Application\\LanguageSchool.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Application\\LanguageSchool.Application.csproj",
+        "projectName": "LanguageSchool.Application",
+        "projectPath": "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Application\\LanguageSchool.Application.csproj",
+        "packagesPath": "C:\\Users\\macic\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\macic\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Domain\\LanguageSchool.Domain.csproj": {
+                "projectPath": "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Domain\\LanguageSchool.Domain.csproj"
+              },
+              "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Shared\\LanguageSchool.Shared.csproj": {
+                "projectPath": "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Shared\\LanguageSchool.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[12.0.0, )"
+            },
+            "FluentValidation.DependencyInjectionExtensions": {
+              "target": "Package",
+              "version": "[12.0.0, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[12.5.0, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.21, )"
+            },
+            "Microsoft.Extensions.Identity.Core": {
+              "target": "Package",
+              "version": "[8.0.21, )"
+            },
+            "Microsoft.Extensions.Identity.Stores": {
+              "target": "Package",
+              "version": "[8.0.21, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Domain\\LanguageSchool.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Domain\\LanguageSchool.Domain.csproj",
+        "projectName": "LanguageSchool.Domain",
+        "projectPath": "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Domain\\LanguageSchool.Domain.csproj",
+        "packagesPath": "C:\\Users\\macic\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\macic\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Infrastructure\\LanguageSchool.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Infrastructure\\LanguageSchool.Infrastructure.csproj",
+        "projectName": "LanguageSchool.Infrastructure",
+        "projectPath": "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Infrastructure\\LanguageSchool.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\macic\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\macic\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Application\\LanguageSchool.Application.csproj": {
+                "projectPath": "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Application\\LanguageSchool.Application.csproj"
+              },
+              "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Domain\\LanguageSchool.Domain.csproj": {
+                "projectPath": "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Domain\\LanguageSchool.Domain.csproj"
+              },
+              "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Shared\\LanguageSchool.Shared.csproj": {
+                "projectPath": "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Shared\\LanguageSchool.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[12.5.0, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.21, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.21, )"
+            },
+            "Microsoft.EntityFrameworkCore.InMemory": {
+              "target": "Package",
+              "version": "[8.0.21, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.21, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.21, )"
+            },
+            "Microsoft.Extensions.Http": {
+              "target": "Package",
+              "version": "[8.0.1, )"
+            },
+            "QuestPDF": {
+              "target": "Package",
+              "version": "[2024.10.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Shared\\LanguageSchool.Shared.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Shared\\LanguageSchool.Shared.csproj",
+        "projectName": "LanguageSchool.Shared",
+        "projectPath": "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Shared\\LanguageSchool.Shared.csproj",
+        "packagesPath": "C:\\Users\\macic\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\macic\\Desktop\\RS1 seminarski\\languageSchool-api-main\\LanguageSchool.Shared\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files (x86)\\Microsoft\\Xamarin\\NuGet\\"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\macic\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Xamarin.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Hosting.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
